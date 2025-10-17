@@ -1,0 +1,70 @@
+создание:
+def get_llm():
+    return LLM(
+        model="gemini/gemini-2.0-flash",
+        temperature=0.1,
+        provider="google",
+        api_key=os.getenv('GEMINI_API_KEY')
+    )
+подключение:
+def create_manager_agent(llm, role = None, goal = None, backstory = None):
+    return Agent(
+        role=role ,
+        goal=goal ',
+        backstory=backstory ,
+        tools=[],
+        verbose=True,
+        allow_delegation=False,
+        llm=llm
+    )
+
+
+
+
+
+
+
+
+ТАски
+    лучше анализировать сразу болольшой обьем запросов (20) агент проверки-калибровки для этого сделать
+    два отделльных агента
+    агента калибровки на основе документов
+    
+
+
+
+
+
+
+
+
+
+source /Users/shinra/prog/atlas2/crewai-env/bin/activate
+cd /Users/shinra/prog/atlas2/crew-atl/crew_atl && source /Users/shinra/prog/atlas2/crewai-env/bin/activate
+    python3 booking_test2.py
+    python3 test_booking.py
+    python3 booking_test2.py batch 20
+
+
+
+
+
+
+
+tasks:
+    тестировщик ток текст
+    бот оценщик тоже логи имеет
+    @пусть будут просто рекомендации к промту, а не исправление
+    больше тестов с разными данными из таблицы
+    сценарий при одном сообщении
+    случаи при билете туда обратно
+    обработка несуществующих маршрутов
+    ошибка при неправильном маршруте уходит в цикл
+    тестировщик должен быть автоматически сразу несколько(20-30)
+
+    Добрый вечер, сегодня хотел бы вам показать результат, но показывать нечего
+    У появились ошибки, и я до сих пор не могу разобраться в их причине
+    возможно из-за того что есть ограничение в количестве запросов за 30 секунд
+    но после добавления дилея ничего не изменилось
+    я пытаюсь исправить, но пока ничего не получается
+    простите пожалуйста

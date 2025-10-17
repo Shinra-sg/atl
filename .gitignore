@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+crewai-env/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+pytestdebug.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# pyright
+pyrightconfig.json
+
+# pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# VSCode / IDE
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+
+# Logs and temp
+*.log
+logs/
+**/logs/**
+/tmp/
+*.tmp
+.DS_Store
+
+# Local data
+*.sqlite3
+*.db
+
+# Node/Yarn (if any)
+node_modules/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+
+# Crew project specific
+crew-atl/crew_atl/logs/
+crew-atl/crew_atl/src/crew_atl/logs/
+crew-atl/crew_atl/src/crew_atl/__pycache__/
+crew-atl/crew_atl/__pycache__/
